@@ -186,3 +186,4 @@ nexcore-portfolio/
 © 2026 NexCore Innovations. جميع الحقوق محفوظة.
 
 </div>
+ 
