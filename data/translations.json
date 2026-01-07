@@ -1,0 +1,340 @@
+{
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "projects": "Projects",
+      "gallery": "Gallery",
+      "code": "Code",
+      "blog": "Blog",
+      "contact": "Contact",
+      "faq": "FAQ"
+    },
+    "hero": {
+      "title": "NexCore Innovations",
+      "subtitle": "Pioneering the Future of AI & Cloud Solutions",
+      "description": "We transform businesses through cutting-edge technology, innovative design, and intelligent automation.",
+      "cta_primary": "Explore Our Work",
+      "cta_secondary": "Get In Touch",
+      "watch_video": "Watch Demo"
+    },
+    "about": {
+      "title": "About Us",
+      "heading": "Building Tomorrow's Technology Today",
+      "description": "NexCore Innovations is a leading technology company specializing in artificial intelligence, cloud infrastructure, and digital transformation solutions.",
+      "mission": "Our Mission",
+      "mission_text": "To empower businesses with innovative technology solutions that drive growth and efficiency.",
+      "vision": "Our Vision",
+      "vision_text": "To be the global leader in AI-powered business transformation.",
+      "values": "Our Values",
+      "innovation": "Innovation",
+      "excellence": "Excellence",
+      "integrity": "Integrity",
+      "collaboration": "Collaboration"
+    },
+    "services": {
+      "title": "Our Services",
+      "heading": "Comprehensive Technology Solutions",
+      "ai_solutions": "AI Solutions",
+      "ai_desc": "Advanced machine learning, natural language processing, and intelligent automation systems.",
+      "cloud_services": "Cloud Infrastructure",
+      "cloud_desc": "Scalable, secure, and reliable cloud solutions for modern enterprises.",
+      "web_dev": "Web Development",
+      "web_desc": "Modern, responsive, and high-performance websites and web applications.",
+      "mobile_apps": "Mobile Applications",
+      "mobile_desc": "Native and cross-platform mobile apps for iOS and Android.",
+      "data_analytics": "Data Analytics",
+      "data_desc": "Real-time insights and predictive analytics for data-driven decisions.",
+      "consulting": "Tech Consulting",
+      "consulting_desc": "Strategic technology consulting to transform your business."
+    },
+    "portfolio": {
+      "title": "Our Portfolio",
+      "heading": "Featured Projects",
+      "filter_all": "All",
+      "filter_identity": "Brand Identity",
+      "filter_web": "Web Design",
+      "filter_mobile": "Mobile Apps",
+      "filter_video": "Videos"
+    },
+    "projects": {
+      "title": "Our Projects",
+      "heading": "Large-Scale Implementations",
+      "enterprise_ai": "Enterprise AI Platform",
+      "enterprise_desc": "Complete AI infrastructure for Fortune 500 company.",
+      "smart_city": "Smart City Dashboard",
+      "smart_desc": "IoT-based city management system with real-time monitoring.",
+      "ecommerce": "E-Commerce Ecosystem",
+      "ecommerce_desc": "Full-stack e-commerce platform handling millions of transactions.",
+      "healthcare": "Healthcare AI System",
+      "healthcare_desc": "AI-powered diagnostic and patient management system."
+    },
+    "gallery": {
+      "title": "Media Gallery",
+      "heading": "Images & Videos",
+      "images": "Images",
+      "videos": "Videos",
+      "view_all": "View All Media"
+    },
+    "code": {
+      "title": "Code Repository",
+      "heading": "Open Source & Examples",
+      "description": "Explore our code repositories and implementation examples.",
+      "view_github": "View on GitHub",
+      "copy_code": "Copy Code",
+      "copied": "Copied!"
+    },
+    "testimonials": {
+      "title": "Testimonials",
+      "heading": "What Our Clients Say"
+    },
+    "pricing": {
+      "title": "Pricing Plans",
+      "heading": "Choose Your Plan",
+      "starter": "Starter",
+      "professional": "Professional",
+      "enterprise": "Enterprise",
+      "features": "Includes all essential features for small businesses.",
+      "get_started": "Get Started"
+    },
+    "faq": {
+      "title": "FAQ",
+      "heading": "Frequently Asked Questions",
+      "q1": "What services do you offer?",
+      "a1": "We offer a comprehensive range of services including AI solutions, cloud infrastructure, web development, mobile applications, data analytics, and tech consulting.",
+      "q2": "How long does a typical project take?",
+      "a2": "Project timelines vary based on complexity. A simple website might take 2-4 weeks, while enterprise solutions can take 3-6 months.",
+      "q3": "Do you provide ongoing support?",
+      "a3": "Yes! We offer comprehensive support and maintenance packages to ensure your solutions continue to perform optimally.",
+      "q4": "What industries do you serve?",
+      "a4": "We serve clients across various industries including healthcare, finance, retail, education, government, and technology."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "heading": "Get In Touch",
+      "name": "Your Name",
+      "email": "Email Address",
+      "company": "Company",
+      "service": "Service Interest",
+      "message": "Your Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "sent": "Message Sent!",
+      "address": "123 Innovation Drive, Tech City, TC 12345",
+      "phone": "+1 (555) 123-4567",
+      "email_contact": "hello@nexcore.io"
+    },
+    "footer": {
+      "tagline": "Pioneering the Future of Technology",
+      "quick_links": "Quick Links",
+      "services": "Services",
+      "about": "About",
+      "portfolio": "Portfolio",
+      "contact": "Contact",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "copyright": "© 2026 NexCore Innovations. All rights reserved.",
+      "follow_us": "Follow Us"
+    },
+    "automation": {
+      "title": "Automation Dashboard",
+      "heading": "System Status & Automation",
+      "auto_backup": "Auto-Backup",
+      "auto_backup_status": "Enabled - Every 24 hours",
+      "auto_translate": "Auto-Translate",
+      "auto_translate_status": "Active - Real-time",
+      "auto_deploy": "Auto-Deploy",
+      "auto_deploy_status": "Ready - Git connected",
+      "last_backup": "Last Backup",
+      "next_backup": "Next Backup",
+      "system_healthy": "System Healthy"
+    },
+    "features": {
+      "title": "Advanced Features",
+      "dark_mode": "Dark/Light Mode",
+      "dark_desc": "Switch between themes for comfortable viewing",
+      "bilingual": "Bilingual Support",
+      "bilingual_desc": "Full English and Arabic support with RTL",
+      "responsive": "Fully Responsive",
+      "responsive_desc": "Works perfectly on all devices",
+      "seo": "SEO Optimized",
+      "seo_desc": "Built-in SEO optimization and verification",
+      "speed": "High Performance",
+      "speed_desc": "Lightning fast loading speeds",
+      "security": "Secure & Safe",
+      "security_desc": "Enterprise-grade security features"
+    }
+  },
+  "ar": {
+    "nav": {
+      "home": "الرئيسية",
+      "about": "من نحن",
+      "services": "خدماتنا",
+      "portfolio": "أعمالنا",
+      "projects": "المشاريع",
+      "gallery": "المعرض",
+      "code": "الأكواد",
+      "blog": "المدونة",
+      "contact": "اتصل بنا",
+      "faq": "الأسئلة الشائعة"
+    },
+    "hero": {
+      "title": "نيكس كور للابتكار",
+      "subtitle": "رواد مستقبل الذكاء الاصطناعي والحلول السحابية",
+      "description": "نحوّل الأعمال من خلال التقنية المتطورة والتصميم المبتكر والأتمتة الذكية.",
+      "cta_primary": "استكشف أعمالنا",
+      "cta_secondary": "تواصل معنا",
+      "watch_video": "شاهد العرض"
+    },
+    "about": {
+      "title": "من نحن",
+      "heading": "بناء تقنية المستقبل اليوم",
+      "description": "نيكس كور للابتكار هي شركة تقنية رائدة متخصصة في الذكاء الاصطناعي والبنية التحتية السحابية وحلول التحول الرقمي.",
+      "mission": "رسالتنا",
+      "mission_text": "تمكين الأعمال من خلال حلول تقنية مبتكرة تدفع النمو والكفاءة.",
+      "vision": "رؤيتنا",
+      "vision_text": "أن نكون الرواد العالميين في التحول الذكي للأعمال.",
+      "values": "قيمنا",
+      "innovation": "الابتكار",
+      "excellence": "التميز",
+      "integrity": "النزاهة",
+      "collaboration": "التعاون"
+    },
+    "services": {
+      "title": "خدماتنا",
+      "heading": "حلول تقنية شاملة",
+      "ai_solutions": "حلول الذكاء الاصطناعي",
+      "ai_desc": "التعلم الآلي المتقدم ومعالجة اللغة الطبيعية وأنظمة الأتمتة الذكية.",
+      "cloud_services": "البنية التحتية السحابية",
+      "cloud_desc": "حلول سحابية قابلة للتوسع وآمنة وموثوقة للشركات الحديثة.",
+      "web_dev": "تطوير الويب",
+      "web_desc": "مواقع وتطبيقات ويب حديثة وسريعة ومتجاوبة.",
+      "mobile_apps": "تطبيقات الجوال",
+      "mobile_desc": "تطبيقات أصلية وعبر المنصات لـ iOS و Android.",
+      "data_analytics": "تحليل البيانات",
+      "data_desc": "رؤى تنبؤية ولحظية لاتخاذ القرارات المبنية على البيانات.",
+      "consulting": "الاستشارات التقنية",
+      "consulting_desc": "استشارات استراتيجية لتحويل أعمالك."
+    },
+    "portfolio": {
+      "title": "أعمالنا",
+      "heading": "مشاريع مميزة",
+      "filter_all": "الكل",
+      "filter_identity": "الهوية البصرية",
+      "filter_web": "تصميم الويب",
+      "filter_mobile": "تطبيقات الجوال",
+      "filter_video": "الفيديوهات"
+    },
+    "projects": {
+      "title": "مشاريعنا",
+      "heading": "تنفيذات واسعة النطاق",
+      "enterprise_ai": "منصة الذكاء المؤسسي",
+      "enterprise_desc": "بنية تحتية كاملة للذكاء الاصطناعي لشركة من الشركات الكبرى.",
+      "smart_city": "لوحة التحكم الذكية",
+      "smart_desc": "نظام إدارة ذكي قائم على إنترنت الأشياء مع مراقبة لحظية.",
+      "ecommerce": "منظومة التجارة الإلكترونية",
+      "ecommerce_desc": "منصة تجارة إلكترونية كاملة تتعامل مع ملايين المعاملات.",
+      "healthcare": "نظام الرعاية الصحية الذكي",
+      "healthcare_desc": "نظام تشخيص وإدارة مرضى قائم على الذكاء الاصطناعي."
+    },
+    "gallery": {
+      "title": "المعرض الإعلامي",
+      "heading": "الصور والفيديوهات",
+      "images": "الصور",
+      "videos": "الفيديوهات",
+      "view_all": "عرض كل الوسائط"
+    },
+    "code": {
+      "title": "مستودع الأكواد",
+      "heading": "مفتوح المصدر وأمثلة",
+      "description": "استكشف مستودعات الأكواد وأمثلة التنفيذ.",
+      "view_github": "عرض على جيت هوب",
+      "copy_code": "نسخ الكود",
+      "copied": "تم النسخ!"
+    },
+    "testimonials": {
+      "title": "آراء العملاء",
+      "heading": "ما يقوله عملاؤنا"
+    },
+    "pricing": {
+      "title": "خطط الأسعار",
+      "heading": "اختر خطتك",
+      "starter": "المبتدئ",
+      "professional": "المحترف",
+      "enterprise": "المؤسسي",
+      "features": "تشمل جميع الميزات الأساسية للشركات الصغيرة.",
+      "get_started": "ابدأ الآن"
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "heading": "الأسئلة المتكررة",
+      "q1": "ما الخدمات التي تقدمونها؟",
+      "a1": "نقدم مجموعة شاملة من الخدمات تشمل حلول الذكاء الاصطناعي والبنية التحتية السحابية وتطوير الويب وتطبيقات الجوال وتحليل البيانات والاستشارات التقنية.",
+      "q2": "كم تستغرق المشاريع عادة؟",
+      "a2": "تختلف مدة المشاريع حسب التعقيد. قد يستغرق الموقع البسيط من 2 إلى 4 أسابيع، بينما قد تستغرق الحلول المؤسسية من 3 إلى 6 أشهر.",
+      "q3": "هل تقدمون دعمًا مستمرًا؟",
+      "a3": "نعم! نقدم حزم دعم وصيانة شاملة لضمان استمرار أداء حلولك بشكل مثالي.",
+      "q4": "في أي مجالات تعملون؟",
+      "a4": "نخدم عملاء في مختلف المجالات بما في ذلك الرعاية الصحية والتمويل والتعليم والحكومة والتكنولوجيا."
+    },
+    "contact": {
+      "title": "اتصل بنا",
+      "heading": "تواصل معنا",
+      "name": "اسمك",
+      "email": "بريدك الإلكتروني",
+      "company": "الشركة",
+      "service": "الخدمة المطلوبة",
+      "message": "رسالتك",
+      "send": "إرسال الرسالة",
+      "sending": "جاري الإرسال...",
+      "sent": "تم إرسال الرسالة!",
+      "address": "123 شارع الابتكار، مدينة التقنية، 12345",
+      "phone": "+1 (555) 123-4567",
+      "email_contact": "hello@nexcore.io"
+    },
+    "footer": {
+      "tagline": "رواد مستقبل التقنية",
+      "quick_links": "روابط سريعة",
+      "services": "الخدمات",
+      "about": "من نحن",
+      "portfolio": "أعمالنا",
+      "contact": "اتصل بنا",
+      "legal": "قانوني",
+      "privacy": "سياسة الخصوصية",
+      "terms": "شروط الخدمة",
+      "copyright": "© 2026 نيكس كور للابتكار. جميع الحقوق محفوظة.",
+      "follow_us": "تابعنا"
+    },
+    "automation": {
+      "title": "لوحة الأتمتة",
+      "heading": "حالة النظام والأتمتة",
+      "auto_backup": "النسخ الاحتياطي التلقائي",
+      "auto_backup_status": "مفعّل - كل 24 ساعة",
+      "auto_translate": "الترجمة التلقائية",
+      "auto_translate_status": "نشط - لحظي",
+      "auto_deploy": "النشر التلقائي",
+      "auto_deploy_status": "مستعد - متصل بجيت",
+      "last_backup": "آخر نسخ احتياطي",
+      "next_backup": "النسخ القادم",
+      "system_healthy": "النظام سليم"
+    },
+    "features": {
+      "title": "ميزات متقدمة",
+      "dark_mode": "الوضع الداكن/الفاتح",
+      "dark_desc": "تبديل بين السمات للراحة المثلى",
+      "bilingual": "دعم ثنائي اللغة",
+      "bilingual_desc": "دعم كامل للإنجليزية والعربية مع RTL",
+      "responsive": "متجاوب بالكامل",
+      "responsive_desc": "يعمل بشكل مثالي على جميع الأجهزة",
+      "seo": "محسّن لمحركات البحث",
+      "seo_desc": "تحسين مدمج للـ SEO والتحقق",
+      "speed": "أداء عالي",
+      "speed_desc": "سرعات تحميل فائقة السرعة",
+      "security": "آمن ومحمي",
+      "security_desc": "ميزات أمان على مستوى المؤسسات"
+    }
+  }
+}

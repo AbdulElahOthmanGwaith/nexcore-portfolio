@@ -1,0 +1,24 @@
+# Robots.txt for NexCore Innovations
+# This file tells search engines which pages to crawl
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://nexcore.io/sitemap.xml
+
+# Crawl-delay (optional, remove if not needed)
+Crawl-delay: 10
+
+# Disallow admin/private directories (if any)
+Disallow: /assets/css/
+Disallow: /assets/js/
+Disallow: /data/
+Disallow: /deployment/
+
+# Language preferences
+# This helps search engines understand multilingual content
+Host: https://nexcore.io
+
+# Clean URLs
+Clean-Param: utm_source&utm_medium&utm_campaign

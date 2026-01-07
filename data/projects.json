@@ -1,0 +1,268 @@
+{
+  "projects": [
+    {
+      "id": "nexcore-identity",
+      "title_en": "NexCore Visual Identity",
+      "title_ar": "الهوية البصرية لنيكس كور",
+      "category": "identity",
+      "image": "nexcore-logo.svg",
+      "description_en": "Complete brand identity system including logo, colors, typography, and applications.",
+      "description_ar": "نظام هوية بصرية كامل يشمل الشعار والألوان والطباعة والتطبيقات.",
+      "features": ["Logo Design", "Color Palette", "Typography", "Applications"],
+      "tags": ["Branding", "Design System", "Corporate Identity"],
+      "gallery": ["nexcore-logo.svg", "business-card-front.svg", "business-card-back.svg"],
+      "videos": [],
+      "code_url": "https://github.com/nexcore/brand-identity",
+      "live_url": "#",
+      "date": "2026-01-08",
+      "featured": true
+    },
+    {
+      "id": "enterprise-ai-platform",
+      "title_en": "Enterprise AI Platform",
+      "title_ar": "منصة الذكاء المؤسسي",
+      "category": "web",
+      "image": "ai-platform.svg",
+      "description_en": "Comprehensive AI infrastructure for enterprise clients with machine learning capabilities.",
+      "description_ar": "بنية تحتية شاملة للذكاء الاصطناعي مع قدرات التعلم الآلي.",
+      "features": ["ML Pipeline", "Data Processing", "API Integration", "Dashboard"],
+      "tags": ["AI", "Machine Learning", "Enterprise"],
+      "gallery": ["dashboard.svg", "analytics.svg"],
+      "videos": ["ai-demo.mp4"],
+      "code_url": "https://github.com/nexcore/ai-platform",
+      "live_url": "#",
+      "date": "2025-12-15",
+      "featured": true
+    },
+    {
+      "id": "smart-city-dashboard",
+      "title_en": "Smart City Dashboard",
+      "title_ar": "لوحة التحكم الذكية",
+      "category": "web",
+      "image": "smart-city.svg",
+      "description_en": "IoT-based city management system with real-time monitoring and analytics.",
+      "description_ar": "نظام إدارة ذكي قائم على إنترنت الأشياء مع مراقبة وتحليلات لحظية.",
+      "features": ["Real-time Monitoring", "IoT Integration", "Alert System", "Reports"],
+      "tags": ["IoT", "Smart City", "Dashboard"],
+      "gallery": ["dashboard-main.svg", "analytics-view.svg"],
+      "videos": ["smart-city.mp4"],
+      "code_url": "https://github.com/nexcore/smart-city",
+      "live_url": "#",
+      "date": "2025-11-20",
+      "featured": true
+    },
+    {
+      "id": "ecommerce-ecosystem",
+      "title_en": "E-Commerce Ecosystem",
+      "title_ar": "منظومة التجارة الإلكترونية",
+      "category": "web",
+      "image": "ecommerce.svg",
+      "description_en": "Full-stack e-commerce platform handling millions of transactions securely.",
+      "description_ar": "منصة تجارة إلكترونية كاملة تتعامل مع ملايين المعاملات بشكل آمن.",
+      "features": ["Payment Gateway", "Inventory Management", "User Accounts", "Analytics"],
+      "tags": ["E-commerce", "Full-stack", "Payment Processing"],
+      "gallery": ["storefront.svg", "admin-panel.svg"],
+      "videos": ["ecommerce-walkthrough.mp4"],
+      "code_url": "https://github.com/nexcore/ecommerce",
+      "live_url": "#",
+      "date": "2025-10-15",
+      "featured": false
+    },
+    {
+      "id": "healthcare-ai",
+      "title_en": "Healthcare AI System",
+      "title_ar": "نظام الرعاية الصحية الذكي",
+      "category": "web",
+      "image": "healthcare.svg",
+      "description_en": "AI-powered diagnostic and patient management system for healthcare facilities.",
+      "description_ar": "نظام تشخيص وإدارة مرضى قائم على الذكاء الاصطناعي.",
+      "features": ["Diagnostic Tools", "Patient Records", "Appointment Scheduling", "Analytics"],
+      "tags": ["Healthcare", "AI", "Medical"],
+      "gallery": ["diagnostic-interface.svg", "patient-dashboard.svg"],
+      "videos": ["healthcare-demo.mp4"],
+      "code_url": "https://github.com/nexcore/healthcare-ai",
+      "live_url": "#",
+      "date": "2025-09-01",
+      "featured": false
+    },
+    {
+      "id": "mobile-app-identity",
+      "title_en": "Mobile App Design",
+      "title_ar": "تصميم تطبيق الجوال",
+      "category": "mobile",
+      "image": "app-design.svg",
+      "description_en": "Modern mobile application design with intuitive UX and beautiful UI.",
+      "description_ar": "تصميم تطبيقات جوال حديثة مع تجربة مستخدم بديهية وواجهة جميلة.",
+      "features": ["UI Design", "UX Research", "Prototyping", "Design System"],
+      "tags": ["Mobile", "UI/UX", "Design"],
+      "gallery": ["app-screens.svg", "app-flow.svg"],
+      "videos": [],
+      "code_url": "https://github.com/nexcore/mobile-designs",
+      "live_url": "#",
+      "date": "2025-08-15",
+      "featured": false
+    }
+  ],
+  "services": [
+    {
+      "id": "ai-solutions",
+      "icon": "🤖",
+      "title_en": "AI Solutions",
+      "title_ar": "حلول الذكاء الاصطناعي",
+      "description_en": "Advanced machine learning, natural language processing, and intelligent automation systems.",
+      "description_ar": "التعلم الآلي المتقدم ومعالجة اللغة الطبيعية وأنظمة الأتمتة الذكية."
+    },
+    {
+      "id": "cloud-services",
+      "icon": "☁️",
+      "title_en": "Cloud Infrastructure",
+      "title_ar": "البنية التحتية السحابية",
+      "description_en": "Scalable, secure, and reliable cloud solutions for modern enterprises.",
+      "description_ar": "حلول سحابية قابلة للتوسع وآمنة وموثوقة للشركات الحديثة."
+    },
+    {
+      "id": "web-development",
+      "icon": "🌐",
+      "title_en": "Web Development",
+      "title_ar": "تطوير الويب",
+      "description_en": "Modern, responsive, and high-performance websites and web applications.",
+      "description_ar": "مواقع وتطبيقات ويب حديثة وسريعة ومتجاوبة."
+    },
+    {
+      "id": "mobile-apps",
+      "icon": "📱",
+      "title_en": "Mobile Applications",
+      "title_ar": "تطبيقات الجوال",
+      "description_en": "Native and cross-platform mobile apps for iOS and Android.",
+      "description_ar": "تطبيقات أصلية وعبر المنصات لـ iOS و Android."
+    },
+    {
+      "id": "data-analytics",
+      "icon": "📊",
+      "title_en": "Data Analytics",
+      "title_ar": "تحليل البيانات",
+      "description_en": "Real-time insights and predictive analytics for data-driven decisions.",
+      "description_ar": "رؤى تنبؤية ولحظية لاتخاذ القرارات المبنية على البيانات."
+    },
+    {
+      "id": "consulting",
+      "icon": "💡",
+      "title_en": "Tech Consulting",
+      "title_ar": "الاستشارات التقنية",
+      "description_en": "Strategic technology consulting to transform your business.",
+      "description_ar": "استشارات استراتيجية لتحويل أعمالك."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "John Smith",
+      "company": "TechCorp Inc.",
+      "role": "CEO",
+      "image": "testimonial-1.jpg",
+      "text_en": "NexCore transformed our business with their innovative AI solutions. Highly recommended!",
+      "text_ar": "حوّلت نيكس كور أعمالنا بحلولها المبتكرة للذكاء الاصطناعي. أنصح بها بشدة!"
+    },
+    {
+      "name": "Sarah Johnson",
+      "company": "Global Solutions",
+      "role": "CTO",
+      "image": "testimonial-2.jpg",
+      "text_en": "Professional team with exceptional technical expertise. Our project was delivered on time and beyond expectations.",
+      "text_ar": "فريق محترف بخبرة استثنائية. تم تنفيذ مشروعنا في الوقت المحدد وفوق التوقعات."
+    },
+    {
+      "name": "Ahmed Al-Farsi",
+      "company": "Innovation Hub",
+      "role": "Director",
+      "image": "testimonial-3.jpg",
+      "text_en": "The bilingual support and modern design exceeded our expectations. Great partnership!",
+      "text_ar": "تجاوز دعم ثنائي اللغة والتصميم الحديث توقعاتنا. شراكة رائعة!"
+    }
+  ],
+  "team": [
+    {
+      "name": "Ahmed Mohamed",
+      "role_en": "CEO & Founder",
+      "role_ar": "الرئيس التنفيذي والمؤسس",
+      "image": "team-1.jpg",
+      "bio_en": "Visionary leader with 15+ years in technology innovation.",
+      "bio_ar": "قائد ذو رؤية مع أكثر من 15 عامًا من الابتكار التقني."
+    },
+    {
+      "name": "Dr. Sarah Chen",
+      "role_en": "AI Research Director",
+      "role_ar": "مديرة أبحاث الذكاء الاصطناعي",
+      "image": "team-2.jpg",
+      "bio_en": "PhD in Machine Learning from MIT, leading our AI initiatives.",
+      "bio_ar": "دكتوراه في التعلم الآلي من معهد ماساتشوستس، تقود مبادرات الذكاء الاصطناعي."
+    },
+    {
+      "name": "Mohammed Al-Rashid",
+      "role_en": "Head of Development",
+      "role_ar": "رئيس قسم التطوير",
+      "image": "team-3.jpg",
+      "bio_en": "Expert in cloud architecture and enterprise solutions.",
+      "image": "team-3.jpg",
+      "bio_en": "Expert in cloud architecture and enterprise solutions.",
+      "bio_ar": "خبير في البنية السحابية والحلول المؤسسية."
+    },
+    {
+      "name": "Emily Watson",
+      "role_en": "Design Director",
+      "role_ar": "مديرة التصميم",
+      "image": "team-4.jpg",
+      "bio_en": "Award-winning designer with a passion for creating beautiful experiences.",
+      "bio_ar": "مصممة حاصلة على جوائز شغوفة بإنشاء تجارب جميلة."
+    }
+  ],
+  "pricing": [
+    {
+      "name_en": "Starter",
+      "name_ar": "المبتدئ",
+      "price": "$999",
+      "period": "project",
+      "features_en": ["Up to 5 pages", "Basic SEO", "Mobile responsive", "Contact form", "30-day support"],
+      "features_ar": ["حتى 5 صفحات", "تحسين محركات البحث الأساسي", "متجاوب مع الجوال", "نموذج تواصل", "دعم 30 يوم"],
+      "highlighted": false
+    },
+    {
+      "name_en": "Professional",
+      "name_ar": "المحترف",
+      "price": "$2,999",
+      "period": "project",
+      "features_en": ["Up to 20 pages", "Advanced SEO", "Custom functionality", "CMS integration", "E-commerce ready", "60-day support"],
+      "features_ar": ["حتى 20 صفحة", "تحسين محركات البحث المتقدم", "وظائف مخصصة", "تكامل نظام إدارة المحتوى", "جاهز للتجارة الإلكترونية", "دعم 60 يوم"],
+      "highlighted": true
+    },
+    {
+      "name_en": "Enterprise",
+      "name_ar": "المؤسسي",
+      "price": "Custom",
+      "period": "",
+      "features_en": ["Unlimited pages", "Full-stack development", "API integration", "Custom AI solutions", "Dedicated support", "6-month maintenance"],
+      "features_ar": ["صفحات غير محدودة", "تطوير كامل", "تكامل واجهات برمجة", "حلول ذكاء اصطناعي مخصصة", "دعم مخصص", "صيانة 6 أشهر"],
+      "highlighted": false
+    }
+  ],
+  "stats": {
+    "projects_completed": 150,
+    "happy_clients": 80,
+    "team_members": 25,
+    "years_experience": 8
+  },
+  "social_links": {
+    "github": "https://github.com/nexcore",
+    "linkedin": "https://linkedin.com/company/nexcore",
+    "twitter": "https://twitter.com/nexcore",
+    "youtube": "https://youtube.com/nexcore",
+    "instagram": "https://instagram.com/nexcore"
+  },
+  "contact": {
+    "email": "hello@nexcore.io",
+    "phone": "+1 (555) 123-4567",
+    "address_en": "123 Innovation Drive, Tech City, TC 12345",
+    "address_ar": "123 شارع الابتكار، مدينة التقنية، 12345",
+    "working_hours_en": "Mon - Fri: 9:00 AM - 6:00 PM",
+    "working_hours_ar": "السبت - الخميس: 9 صباحًا - 6 مساءً"
+  }
+}
